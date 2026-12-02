@@ -8,6 +8,7 @@ let historicoConversas = [];
 let campoMensagem = null;
 let botaoEnviar = null;
 let areaMensagens = null;
+let listaHistorico = null;
 
 function capturarMensagem(mensagem) {
   if (typeof mensagem !== "string") {
@@ -21,6 +22,16 @@ function capturarMensagem(mensagem) {
   }
 
   return mensagem.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+}
+
+function truncarTexto(texto, limite) {
+  texto = String(texto);
+
+  if (texto.length <= limite) {
+    return texto;
+  }
+
+  return texto.slice(0, limite - 1) + "…";
 }
 
 function salvarHistorico() {
@@ -82,7 +93,87 @@ function exibirHistorico() {
 
   historicoConversas.forEach((conversa) => {
     adicionarMensagemNaTela("usuario", conversa.usuario);
-    adicionarMensagemNaTela("chatbot", conversa.chatbot);
+    adicionarMensagemNaTela("nexora", conversa.chatbot);
+  });
+}
+
+function exibirConversa(indice) {
+  if (!areaMensagens) {
+    return;
+  }
+
+  const conversa = historicoConversas[indice];
+
+  if (!conversa) {
+    return;
+  }
+
+  areaMensagens.innerHTML = "";
+  adicionarMensagemNaTela("usuario", conversa.usuario);
+  adicionarMensagemNaTela("nexora", conversa.chatbot);
+
+  if (listaHistorico) {
+    const itens = listaHistorico.querySelectorAll(".list-group-item");
+
+    itens.forEach((item) => {
+      item.classList.remove("active");
+    });
+
+    const itemAtivo = listaHistorico.querySelector(
+      '[data-indice="' + indice + '"]',
+    );
+
+    if (itemAtivo) {
+      itemAtivo.classList.add("active");
+    }
+  }
+}
+
+function destacarUltimaConversa() {
+  if (!listaHistorico) {
+    return;
+  }
+
+  const itens = listaHistorico.querySelectorAll(".list-group-item");
+
+  itens.forEach((item) => {
+    item.classList.remove("active");
+  });
+
+  const ultimo = itens[itens.length - 1];
+
+  if (ultimo) {
+    ultimo.classList.add("active");
+  }
+}
+
+function renderizarListaHistorico() {
+  if (!listaHistorico) {
+    return;
+  }
+
+  listaHistorico.innerHTML = "";
+
+  if (historicoConversas.length === 0) {
+    const itemVazio = document.createElement("li");
+    itemVazio.className = "list-group-item sem-historico";
+    itemVazio.textContent = "Nenhuma conversa ainda.";
+    listaHistorico.appendChild(itemVazio);
+    return;
+  }
+
+  historicoConversas.forEach((conversa, indice) => {
+    const item = document.createElement("li");
+    item.className = "list-group-item";
+    item.dataset.indice = String(indice);
+    item.textContent = truncarTexto(conversa.usuario, 42);
+    item.title = conversa.usuario;
+
+    item.addEventListener("click", function () {
+      exibirConversa(indice);
+    });
+
+    listaHistorico.appendChild(item);
   });
 }
 
@@ -117,9 +208,11 @@ function enviarMensagem() {
   });
 
   adicionarMensagemNaTela("usuario", mensagemOriginal.trim());
-  adicionarMensagemNaTela("chatbot", resposta);
+  adicionarMensagemNaTela("nexora", resposta);
 
   salvarHistorico();
+  renderizarListaHistorico();
+  destacarUltimaConversa();
 
   campoMensagem.value = "";
   campoMensagem.focus();
@@ -129,6 +222,7 @@ function configurarElementos() {
   campoMensagem = document.getElementById("mensagemUsuario");
   botaoEnviar = document.getElementById("btnEnviar");
   areaMensagens = document.getElementById("areaMensagens");
+  listaHistorico = document.getElementById("listaHistorico");
 
   if (!campoMensagem || !botaoEnviar || !areaMensagens) {
     console.warn(
@@ -157,10 +251,13 @@ function iniciarChatbot() {
     configurarElementos();
 
     if (campoMensagem && botaoEnviar && areaMensagens) {
-      exibirHistorico();
+      renderizarListaHistorico();
 
       if (historicoConversas.length === 0) {
-        adicionarMensagemNaTela("chatbot", mensagemInicial);
+        adicionarMensagemNaTela("nexora", mensagemInicial);
+      } else {
+        exibirHistorico();
+        destacarUltimaConversa();
       }
     }
   }
