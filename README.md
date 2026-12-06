@@ -1,30 +1,33 @@
-# 🚀 Nexora — Chatbot Educacional
+# Nexora
 
-## 📖 Sobre o projeto
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.8-7952B3?logo=bootstrap&logoColor=white)
 
-O **Nexora** é um chatbot educacional desenvolvido para auxiliar estudantes do ensino médio no aprendizado de Língua Portuguesa.
+> Projeto acadêmico: chatbot educacional para o estudo de Língua Portuguesa no ensino médio.
 
-A plataforma permite que os estudantes enviem perguntas sobre conteúdos da disciplina e recebam respostas programadas, oferecendo uma maneira simples e acessível de revisar assuntos, esclarecer dúvidas e aprimorar seus conhecimentos.
+# 📑 Sumário
 
-## 🎯 Objetivo
+- [Introdução](#-introdução)
+- [Equipe de desenvolvimento](#-equipe-de-desenvolvimento)
+- [Estrutura do projeto](#-estrutura-do-projeto)
+- [Fluxo e componentes da tela](#-fluxo-e-componentes-da-tela)
+- [Posicionamento](#️-posicionamento)
+- [Descrição da solução](#-descrição-da-solução)
+- [Regras de negócio](#-regras-de-negócio)
+- [Escopo](#-escopo)
+- [Como executar](#️-como-executar)
 
-Desenvolver uma ferramenta educacional que facilite o acesso a conteúdos de Língua Portuguesa, incentivando o aprendizado e auxiliando os estudantes em seus estudos.
+# 📍 Introdução
 
-## 👥 Público-alvo
+O **Nexora** é um chatbot educacional desenvolvido para auxiliar estudantes do ensino médio no aprendizado de Língua Portuguesa. A plataforma permite que o estudante envie perguntas sobre os conteúdos da disciplina e receba respostas programadas, oferecendo uma forma simples e acessível de revisar assuntos e esclarecer dúvidas.
 
-Estudantes do ensino médio que desejam revisar conteúdos, esclarecer dúvidas e aprimorar seus conhecimentos em Língua Portuguesa.
+**Objetivo:** facilitar o acesso a conteúdos de Língua Portuguesa, incentivando o aprendizado e apoiando os estudantes em seus estudos.
 
-## ⚙️ Funcionalidades
+**Público-alvo:** estudantes do ensino médio que desejam revisar conteúdos, esclarecer dúvidas e aprimorar seus conhecimentos em Língua Portuguesa.
 
-- **Perguntas e respostas:** permite que o usuário envie perguntas e receba respostas do chatbot.
-- **Identificação de assuntos:** identifica palavras-chave para reconhecer o conteúdo solicitado, ignorando maiúsculas, pontuação e acentos.
-- **Base de conhecimento:** disponibiliza 297 respostas programadas sobre diferentes conteúdos de Língua Portuguesa.
-- **Histórico de conversas:** registra as perguntas e respostas anteriores. Ao clicar em um item, a conversa rola até aquela pergunta e a destaca.
-- **Limpar histórico:** botão que apaga todas as conversas salvas, com confirmação.
-- **Armazenamento local:** utiliza o LocalStorage para preservar o histórico no navegador (até 100 conversas).
-- **Interface responsiva:** adapta a interface a diferentes tamanhos de tela.
-
-## 📚 Assuntos disponíveis
+**Conteúdos disponíveis:** a base de conhecimento reúne 297 assuntos, organizados nos seguintes eixos:
 
 - Classes gramaticais, formação das palavras e morfologia
 - Análise sintática e orações coordenadas e subordinadas
@@ -35,68 +38,66 @@ Estudantes do ensino médio que desejam revisar conteúdos, esclarecer dúvidas 
 - Interpretação e produção textual
 - Literatura brasileira e portuguesa (movimentos literários)
 
-**Exemplos de perguntas:**
+## 💻 Equipe de desenvolvimento
 
-- `O que é substantivo?`
-- `Quando usar crase?`
-- `Qual a diferença entre por quê e porquê?`
-- `O que é uma oração subordinada?`
-- `O que é romantismo?`
+O Nexora foi desenvolvido por uma equipe de quatro integrantes:
 
-## 💻 Tecnologias utilizadas
+- [miguelarthur202](https://github.com/miguelarthur202)
+- [miguelitopereiraa-dev](https://github.com/miguelitopereiraa-dev)
+- [Guilherme Cauã](https://github.com/gui-cauadev)
+- [rayannemelo222](https://github.com/rayannemelo222)
 
-| Tecnologia | Finalidade |
-|---|---|
-| HTML5 | Estrutura da aplicação |
-| CSS3 | Estilização e aparência visual |
-| JavaScript | Lógica e funcionamento do chatbot |
-| Bootstrap 5.3.8 | Framework CSS utilizado na interface e responsividade |
-
-O projeto utiliza **JavaScript puro (Vanilla JavaScript)** para desenvolver a lógica do chatbot, sem utilizar frameworks JavaScript como React, Vue ou Angular.
-
-## 🏗️ Estrutura do projeto
+# 📂 Estrutura do projeto
 
 ```text
 Nexora/
 │
 ├── CSS/
-│   └── style.css
+│   └── style.css      # Estilos personalizados da interface
 │
 ├── JS/
-│   ├── respostas.js
-│   └── script.js
+│   ├── respostas.js   # Base de conhecimento e busca por assunto
+│   └── script.js      # Lógica do chat, histórico e envio de mensagens
 │
-├── index.html
-│
-└── README.md
+├── index.html         # Estrutura da página
+└── README.md          # Documentação do projeto
 ```
 
-### Organização dos arquivos
+# 📋 Fluxo e componentes da tela
 
-- **index.html:** contém a estrutura principal da aplicação.
-- **CSS/style.css:** responsável pela estilização personalizada.
-- **JS/script.js:** contém a lógica principal do chatbot, envio de mensagens e gerenciamento do histórico.
-- **JS/respostas.js:** contém a base de conhecimento, as respostas programadas e a busca por assunto.
-- **README.md:** apresenta as informações e a documentação do projeto.
+## Fluxo de navegação
 
-## 🧠 Funcionamento do chatbot
+O Nexora é uma aplicação de tela única. O fluxo principal é:
 
-O funcionamento do Nexora acontece por meio de algumas etapas:
+1. O usuário abre o `index.html` e vê a mensagem de boas-vindas.
+2. Digita uma pergunta no campo de mensagens e envia.
+3. O sistema valida o texto e busca o assunto na base de conhecimento.
+4. A resposta é exibida na conversa, e o par pergunta/resposta é salvo no histórico.
+5. O usuário pode selecionar um item do histórico para voltar àquela pergunta ou limpar o histórico.
 
-1. O usuário digita uma pergunta no campo de mensagens.
-2. O JavaScript valida o texto digitado.
-3. A busca procura palavras-chave na pergunta, aceitando apenas palavras inteiras (por exemplo, "conto" não é encontrado dentro de "encontro") e plurais simples.
-4. Se mais de um termo for encontrado, vale o mais específico, ou seja, o mais longo.
-5. A resposta correspondente é apresentada na conversa.
-6. A pergunta e a resposta são armazenadas no histórico.
+## Mapeamento de componentes da tela
 
-**Atenção aos acentos:** a busca ignora acentos na maioria dos casos, mas respeita os de "por quê" e "porquê", que têm significados diferentes.
+| Componente | Função | Prioridade |
+|---|---|---|
+| Cabeçalho | Identifica o chatbot (nome e descrição). | Média |
+| Histórico | Lista as perguntas anteriores e contém o botão **Limpar**. | Média |
+| Área de mensagens | Exibe a conversa e atualiza de forma acessível a cada nova mensagem. | Alta |
+| Campo de digitação e botão **Enviar** | Recebem e enviam a pergunta do usuário. | Alta |
 
-Se nenhum assunto for encontrado, o chatbot avisa e sugere temas como gramática, análise sintática, ortografia, interpretação de texto e literatura.
+## 🗺️ Posicionamento
 
-## ➕ Como adicionar um novo assunto
+O Nexora se posiciona como uma ferramenta de apoio aos estudos, voltada à revisão rápida de conteúdos de Língua Portuguesa. Ele não substitui o professor nem o material didático: oferece respostas objetivas, com exemplos, para tirar dúvidas pontuais do estudante.
 
-Cada assunto é um objeto na lista de `JS/respostas.js`:
+## 💡 Descrição da solução
+
+O sistema funciona inteiramente no navegador, com HTML, CSS e JavaScript puro para a lógica (o Bootstrap é usado apenas na interface). A cada pergunta:
+
+1. O JavaScript valida o texto digitado.
+2. A busca normaliza a pergunta (minúsculas, sem pontuação e sem acentos) e procura os termos cadastrados na base de conhecimento.
+3. A resposta do assunto encontrado é exibida; se nada for encontrado, o chatbot avisa e sugere temas.
+4. A pergunta e a resposta são gravadas no histórico.
+
+Cada assunto da base é um objeto em `JS/respostas.js`:
 
 ```js
 {
@@ -107,38 +108,28 @@ Cada assunto é um objeto na lista de `JS/respostas.js`:
 },
 ```
 
-- Escreva os termos em **minúsculas e sem acento** (exceto no campo opcional `palavrasComAcento`, usado quando o acento muda o sentido).
-- O `assunto` não pode se repetir, e um mesmo termo não deve aparecer em assuntos diferentes.
+Para incluir um novo assunto, escreva os termos em minúsculas e sem acento (o campo opcional `palavrasComAcento` serve para termos em que o acento muda o sentido). O `assunto` não pode se repetir, e um mesmo termo não deve aparecer em assuntos diferentes.
 
-## 📱 Interface e responsividade
+## 🔭 Escopo
 
-O Nexora utiliza o Bootstrap 5.3.8 para auxiliar na construção de uma interface organizada e responsiva.
+**Incluído nesta versão:**
 
-O framework disponibiliza componentes e classes que facilitam a organização dos elementos visuais e a adaptação da aplicação a diferentes dispositivos.
+- Respostas programadas sobre conteúdos de Língua Portuguesa do ensino médio.
+- Histórico de conversas salvo no navegador.
+- Interface responsiva, de tela única.
 
-## ▶️ Como executar o projeto
+**Fora do escopo:**
 
-1. Faça o download ou clone do repositório.
-2. Abra a pasta do projeto no Visual Studio Code.
-3. Abra o arquivo `index.html` no navegador.
-4. Digite uma pergunta no campo de mensagens.
-5. Clique em **Enviar** ou pressione Enter para receber uma resposta.
+- Respostas geradas por inteligência artificial.
+- Servidor, banco de dados ou login de usuários.
+- Sincronização do histórico entre dispositivos.
+
+**Possíveis evoluções:** sugestão de termos parecidos quando houver erro de digitação, botões com perguntas sugeridas e um modo de exercícios.
+
+## ▶️ Como executar
+
+1. Baixe ou clone o repositório.
+2. Abra o arquivo `index.html` no navegador. Não é necessário servidor, instalação nem chave de API.
+3. Digite uma pergunta (por exemplo, "O que é crase?") e clique em **Enviar** ou pressione Enter.
 
 > O Bootstrap e as fontes do Google são carregados pela internet, então é preciso estar conectado para ver o visual completo.
-
-## 👨‍💻 Equipe de desenvolvimento
-
-O Nexora foi desenvolvido por uma equipe de quatro integrantes:
-
-- [miguelarthur202](https://github.com/miguelarthur202)
-- [miguelitopereiraa-dev](https://github.com/miguelitopereiraa-dev)
-- [Guilherme Cauã](https://github.com/gui-cauadev)
-- [rayannemelo222](https://github.com/rayannemelo222)
-
-## 📌 Status do projeto
-
-Projeto acadêmico desenvolvido para fins educacionais.
-
-## 📄 Licença
-
-Projeto desenvolvido para fins acadêmicos e educacionais.
