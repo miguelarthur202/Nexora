@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nexora</title>
+
+  <!-- Bootstrap 5.3.8 -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- CSS personalizado -->
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+  <!-- Identificação do chatbot -->
+  <header id="cabecalho" class="bg-primary text-white text-center py-3">
+    <h1 class="h3 mb-1">Nexora</h1>
+    <p class="mb-0">Sua assistente de Língua Portuguesa</p>
+  </header>
+
+  <div class="container py-3">
+    <div class="row g-3">
+
+      <!-- Histórico de conversas -->
+      <aside id="areaHistorico" class="col-12 col-md-4">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+          <h2 class="h5 mb-0">Histórico</h2>
+          <button
+            type="button"
+            id="btnLimparHistorico"
+            class="btn btn-sm btn-outline-secondary"
+          >
+            Limpar
+          </button>
+        </div>
+
+        <ul id="listaHistorico" class="list-group card"></ul>
+      </aside>
+
+      <!-- Área principal do chatbot -->
+      <main id="chat" class="col-12 col-md-8">
+
+        <!-- Área das mensagens -->
+        <section
+          id="areaMensagens"
+          class="border rounded p-3 mb-3 overflow-auto"
+          aria-live="polite"
+          aria-label="Conversa"
+        ></section>
+
+        <!-- Campo de digitação e envio -->
+        <div id="areaDigitacao" class="input-group">
+
+          <input
+            type="text"
+            id="mensagemUsuario"
+            class="form-control"
+            placeholder="Digite sua pergunta"
+            aria-label="Sua pergunta"
+            autocomplete="off"
+          >
+
+          <button
+            type="button"
+            id="btnEnviar"
+            class="btn btn-primary"
+          >
+            Enviar
+          </button>
+
+        </div>
+      </main>
+
+    </div>
+  </div>
+
+  <!-- JavaScript do Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Scripts do Nexora -->
+  <script src="JS/respostas.js"></script>
+  <script src="JS/script.js"></script>
+
+</body>
+</html>
