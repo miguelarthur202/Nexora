@@ -3,12 +3,16 @@ const nomeChatbot = "Nexora";
 const mensagemInicial =
   "Olá! Sou a Nexora, sua assistente educacional. Como posso ajudar nos seus estudos?";
 
+const limiteHistorico = 100;
+
 let historicoConversas = [];
 
 let campoMensagem = null;
 let botaoEnviar = null;
 let areaMensagens = null;
 let listaHistorico = null;
+let botaoLimpar = null;
+let temporizadorDestaque = null;
 
 function capturarMensagem(mensagem) {
   if (typeof mensagem !== "string") {
@@ -68,7 +72,7 @@ function carregarHistorico() {
   }
 }
 
-function adicionarMensagemNaTela(remetente, mensagem) {
+function adicionarMensagemNaTela(remetente, mensagem, indice) {
   if (!areaMensagens) {
     console.warn("A área de mensagens não foi encontrada no HTML.");
     return;
@@ -78,6 +82,10 @@ function adicionarMensagemNaTela(remetente, mensagem) {
 
   elementoMensagem.classList.add("mensagem", remetente);
   elementoMensagem.textContent = mensagem;
+
+  if (indice !== undefined) {
+    elementoMensagem.dataset.indice = String(indice);
+  }
 
   areaMensagens.appendChild(elementoMensagem);
 
@@ -91,26 +99,16 @@ function exibirHistorico() {
 
   areaMensagens.innerHTML = "";
 
-  historicoConversas.forEach((conversa) => {
-    adicionarMensagemNaTela("usuario", conversa.usuario);
-    adicionarMensagemNaTela("nexora", conversa.chatbot);
+  historicoConversas.forEach((conversa, indice) => {
+    adicionarMensagemNaTela("usuario", conversa.usuario, indice);
+    adicionarMensagemNaTela("nexora", conversa.chatbot, indice);
   });
 }
 
 function exibirConversa(indice) {
-  if (!areaMensagens) {
+  if (!areaMensagens || !historicoConversas[indice]) {
     return;
   }
-
-  const conversa = historicoConversas[indice];
-
-  if (!conversa) {
-    return;
-  }
-
-  areaMensagens.innerHTML = "";
-  adicionarMensagemNaTela("usuario", conversa.usuario);
-  adicionarMensagemNaTela("nexora", conversa.chatbot);
 
   if (listaHistorico) {
     const itens = listaHistorico.querySelectorAll(".list-group-item");
@@ -127,6 +125,34 @@ function exibirConversa(indice) {
       itemAtivo.classList.add("active");
     }
   }
+
+  // A conversa completa continua na tela: só rolamos até a pergunta escolhida
+  const mensagens = areaMensagens.querySelectorAll(
+    '.mensagem[data-indice="' + indice + '"]',
+  );
+
+  if (mensagens.length === 0) {
+    return;
+  }
+
+  areaMensagens
+    .querySelectorAll(".mensagem.destaque")
+    .forEach((mensagem) => mensagem.classList.remove("destaque"));
+
+  mensagens.forEach((mensagem) => mensagem.classList.add("destaque"));
+
+  const topoMensagem = mensagens[0].getBoundingClientRect().top;
+  const topoArea = areaMensagens.getBoundingClientRect().top;
+
+  areaMensagens.scrollTo({
+    top: areaMensagens.scrollTop + (topoMensagem - topoArea) - 12,
+    behavior: "smooth",
+  });
+
+  clearTimeout(temporizadorDestaque);
+  temporizadorDestaque = setTimeout(function () {
+    mensagens.forEach((mensagem) => mensagem.classList.remove("destaque"));
+  }, 2000);
 }
 
 function destacarUltimaConversa() {
@@ -168,9 +194,18 @@ function renderizarListaHistorico() {
     item.dataset.indice = String(indice);
     item.textContent = truncarTexto(conversa.usuario, 42);
     item.title = conversa.usuario;
+    item.tabIndex = 0;
+    item.setAttribute("role", "button");
 
     item.addEventListener("click", function () {
       exibirConversa(indice);
+    });
+
+    item.addEventListener("keydown", function (evento) {
+      if (evento.key === "Enter" || evento.key === " ") {
+        evento.preventDefault();
+        exibirConversa(indice);
+      }
     });
 
     listaHistorico.appendChild(item);
@@ -184,7 +219,9 @@ function processarMensagem(mensagem) {
     return "Digite uma mensagem válida.";
   }
 
-  return buscarResposta(mensagemTratada);
+  // A busca recebe o texto original (só com trim): ela mesma normaliza os
+  // acentos e precisa deles para diferenciar "por quê" de "porquê".
+  return buscarResposta(mensagem.trim());
 }
 
 function enviarMensagem() {
@@ -207,8 +244,15 @@ function enviarMensagem() {
     chatbot: resposta,
   });
 
-  adicionarMensagemNaTela("usuario", mensagemOriginal.trim());
-  adicionarMensagemNaTela("nexora", resposta);
+  if (historicoConversas.length > limiteHistorico) {
+    historicoConversas.splice(0, historicoConversas.length - limiteHistorico);
+    exibirHistorico();
+  } else {
+    const indice = historicoConversas.length - 1;
+
+    adicionarMensagemNaTela("usuario", mensagemOriginal.trim(), indice);
+    adicionarMensagemNaTela("nexora", resposta, indice);
+  }
 
   salvarHistorico();
   renderizarListaHistorico();
@@ -218,11 +262,36 @@ function enviarMensagem() {
   campoMensagem.focus();
 }
 
+function limparHistorico() {
+  if (historicoConversas.length === 0) {
+    return;
+  }
+
+  if (!window.confirm("Apagar todo o histórico de conversas?")) {
+    return;
+  }
+
+  historicoConversas = [];
+
+  try {
+    if (typeof localStorage !== "undefined") {
+      localStorage.removeItem("historicoNexora");
+    }
+  } catch (erro) {
+    console.error("Não foi possível limpar o histórico:", erro);
+  }
+
+  areaMensagens.innerHTML = "";
+  adicionarMensagemNaTela("nexora", mensagemInicial);
+  renderizarListaHistorico();
+}
+
 function configurarElementos() {
   campoMensagem = document.getElementById("mensagemUsuario");
   botaoEnviar = document.getElementById("btnEnviar");
   areaMensagens = document.getElementById("areaMensagens");
   listaHistorico = document.getElementById("listaHistorico");
+  botaoLimpar = document.getElementById("btnLimparHistorico");
 
   if (!campoMensagem || !botaoEnviar || !areaMensagens) {
     console.warn(
@@ -232,6 +301,10 @@ function configurarElementos() {
   }
 
   botaoEnviar.addEventListener("click", enviarMensagem);
+
+  if (botaoLimpar) {
+    botaoLimpar.addEventListener("click", limparHistorico);
+  }
 
   campoMensagem.addEventListener("keydown", function (evento) {
     if (evento.key === "Enter" && !evento.shiftKey) {
