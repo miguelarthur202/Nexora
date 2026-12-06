@@ -1,32 +1,3 @@
-.pontinho {
-  background: var(--nexora-roxo);
-}
-
-.mensagem-bem-vinda {
-  max-width: 72%;
-  padding: clamp(1.5rem, 4vw, 2.5rem);
-  border: 1px solid rgba(200, 94, 67, 0.18);
-  border-radius: 24px;
-  background:
-    radial-gradient(
-      circle at 90% 15%,
-      rgba(231, 185, 112, 0.2),
-      transparent 9rem
-    ),
-    linear-gradient(135deg, #fffdf8, #f8eee3);
-  color: var(--nexora-texto-suave);
-  font-size: 0.97rem;
-  line-height: 1.75;
-}
-
-.mensagem-bem-vinda strong {
-  margin-bottom: 0.65rem;
-  color: var(--nexora-tinta);
-  font-family: "Fraunces", Georgia, serif;
-  font-size: clamp(1.35rem, 3vw, 1.8rem);
-  font-weight: 600;
-  letter-spacing: -0.04em;
-}
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap");
 
 :root {
@@ -156,6 +127,7 @@ body {
 }
 
 #areaMensagens {
+  height: 50vh;
   background: var(--nexora-superficie);
   border: 1px solid var(--nexora-borda);
   border-radius: var(--nexora-radius);
@@ -600,7 +572,7 @@ body {
 }
 
 /* Correção de exibição das mensagens criadas diretamente pelo JavaScript.
-   O script adiciona o texto diretamente em .mensagem.usuario e .mensagem.chatbot,
+   O script adiciona o texto diretamente em .mensagem.usuario e .mensagem.nexora,
    sem criar elementos internos .bolha ou .avatar. */
 #areaMensagens > .mensagem {
   display: block;
@@ -624,7 +596,7 @@ body {
   box-shadow: 0 7px 18px rgba(169, 71, 50, 0.16);
 }
 
-#areaMensagens > .mensagem.chatbot {
+#areaMensagens > .mensagem.nexora {
   align-self: flex-start;
   margin-right: auto;
   background: var(--nexora-papel);
