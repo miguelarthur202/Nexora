@@ -13,9 +13,7 @@ Tire dúvidas de gramática, ortografia, literatura e interpretação de texto c
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.8-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-2ea44f?style=flat-square)
 ![Status](https://img.shields.io/badge/status-projeto%20acad%C3%AAmico-1f6feb?style=flat-square)
-![Respostas](https://img.shields.io/badge/respostas-297-orange?style=flat-square)
 
 </div>
 
@@ -34,7 +32,6 @@ Tire dúvidas de gramática, ortografia, literatura e interpretação de texto c
 - [🏗️ Estrutura do projeto](#️-estrutura-do-projeto)
 - [⚠️ Limitações conhecidas](#️-limitações-conhecidas)
 - [👨‍💻 Equipe](#-equipe)
-- [📄 Licença](#-licença)
 
 ---
 
@@ -79,10 +76,13 @@ O que é romantismo?
 
 ## ✨ Funcionalidades
 
-- 💬 **Perguntas e respostas:** envie perguntas e receba respostas de uma base com 297 respostas programadas sobre Língua Portuguesa.
-- 🔎 **Busca por palavras-chave:** reconhece o assunto da pergunta, ignorando maiúsculas, pontuação e acentos.
-- 🕘 **Histórico de conversas:** guarda até 100 conversas no navegador (`LocalStorage`). Ao clicar em um item, a conversa rola até a pergunta e a destaca. Um botão apaga tudo, com confirmação.
-- 📱 **Interface responsiva:** adapta-se a diferentes tamanhos de tela.
+💬 **Perguntas e respostas:** envie perguntas e receba respostas programadas sobre Língua Portuguesa.
+
+🔎 **Busca por palavras-chave:** reconhece o assunto da pergunta, ignorando maiúsculas, pontuação e acentos.
+
+🕘 **Histórico de conversas:** guarda até 100 conversas no navegador (`LocalStorage`). Ao clicar em um item, a conversa rola até a pergunta e a destaca. Um botão apaga tudo, com confirmação.
+
+📱 **Interface responsiva:** adapta-se a diferentes tamanhos de tela.
 
 ---
 
@@ -93,24 +93,32 @@ O que é romantismo?
     <td valign="top">
 
 **📝 Gramática**
-- Classes gramaticais, formação das palavras e morfologia
-- Análise sintática e orações coordenadas e subordinadas
-- Concordância, regência e crase
+
+Classes gramaticais, formação das palavras e morfologia
+
+Análise sintática e orações coordenadas e subordinadas
+
+Concordância, regência e crase
 
     </td>
     <td valign="top">
 
 **✍️ Língua e escrita**
-- Ortografia, acentuação e pontuação
-- Semântica e figuras de linguagem
-- Gêneros e tipos textuais
+
+Ortografia, acentuação e pontuação
+
+Semântica e figuras de linguagem
+
+Gêneros e tipos textuais
 
     </td>
     <td valign="top">
 
 **📖 Texto e literatura**
-- Interpretação e produção textual
-- Literatura brasileira e portuguesa (movimentos literários)
+
+Interpretação e produção textual
+
+Literatura brasileira e portuguesa (movimentos literários)
 
     </td>
   </tr>
@@ -163,9 +171,11 @@ flowchart LR
 
 **Regras da busca:**
 
-- Aceita apenas **palavras inteiras**. Por exemplo, "conto" não é encontrado dentro de "encontro".
-- Aceita **plurais simples**.
-- Se mais de um termo for encontrado, vale o **mais específico**, ou seja, o mais longo.
+Aceita apenas **palavras inteiras**. Por exemplo, "conto" não é encontrado dentro de "encontro".
+
+Aceita **plurais simples**.
+
+Se mais de um termo for encontrado, vale o **mais específico**, ou seja, o mais longo.
 
 > [!IMPORTANT]
 > A busca ignora acentos na maioria dos casos, mas respeita os de "por quê" e "porquê", que têm significados diferentes.
@@ -205,7 +215,6 @@ Nexora/
 │   ├── respostas.js     # Base de conhecimento e busca por assunto
 │   └── script.js        # Lógica do chatbot, mensagens e histórico
 ├── index.html           # Estrutura principal da aplicação
-├── LICENSE              # Licença MIT
 └── README.md            # Documentação do projeto
 ```
 
@@ -213,9 +222,11 @@ Nexora/
 
 ## ⚠️ Limitações conhecidas
 
-- O chatbot responde apenas aos assuntos da base de conhecimento. Perguntas fora dela recebem uma mensagem padrão com sugestões de temas.
-- O histórico fica salvo no navegador (`LocalStorage`) e não é compartilhado entre dispositivos.
-- É preciso estar online para carregar o Bootstrap e as fontes do Google.
+O chatbot responde apenas aos assuntos da base de conhecimento. Perguntas fora dela recebem uma mensagem padrão com sugestões de temas.
+
+O histórico fica salvo no navegador (`LocalStorage`) e não é compartilhado entre dispositivos.
+
+É preciso estar online para carregar o Bootstrap e as fontes do Google.
 
 ---
 
@@ -253,9 +264,5 @@ O Nexora foi desenvolvido por uma equipe de quatro integrantes.
 </table>
 
 ---
-
-## 📄 Licença
-
-Este projeto está licenciado sob a **Licença MIT**. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
 
 Projeto desenvolvido para fins acadêmicos e educacionais.
