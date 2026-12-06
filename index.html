@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -29,9 +28,18 @@
 
       <!-- Histórico de conversas -->
       <aside id="areaHistorico" class="col-12 col-md-4">
-        <h2 class="h5">Histórico</h2>
+        <div class="d-flex justify-content-between align-items-center mb-2">
+          <h2 class="h5 mb-0">Histórico</h2>
+          <button
+            type="button"
+            id="btnLimparHistorico"
+            class="btn btn-sm btn-outline-secondary"
+          >
+            Limpar
+          </button>
+        </div>
 
-        <div id="listaHistorico" class="list-group card"></div>
+        <ul id="listaHistorico" class="list-group card"></ul>
       </aside>
 
       <!-- Área principal do chatbot -->
