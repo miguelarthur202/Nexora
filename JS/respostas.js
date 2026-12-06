@@ -93,9 +93,9 @@ const baseConhecimento = [
   },
   {
     assunto: "verboLigacao",
-    palavras: ["verbo de ligacao", "verbo ligacao"],
+    palavras: ["verbo de ligacao", "verbos de ligacao", "verbo ligacao"],
     resposta:
-      "Verbo de ligação conecta o sujeito a uma característica ou estado. Exemplos: ser, estar e parecer. Em 'Ela está feliz', está é verbo de ligação.",
+      "Verbo de ligação conecta o sujeito a uma característica ou estado. Exemplos: ser, estar, parecer, permanecer e ficar. Em 'Ela está feliz', está é verbo de ligação.",
   },
   {
     assunto: "adjetivo",
@@ -105,7 +105,12 @@ const baseConhecimento = [
   },
   {
     assunto: "adjetivoPatriotico",
-    palavras: ["adjetivo patriotico", "adjetivo gentílico", "gentilico"],
+    palavras: [
+      "adjetivo patrio",
+      "adjetivo patriotico",
+      "adjetivo gentílico",
+      "gentilico",
+    ],
     resposta:
       "Adjetivo pátrio ou gentílico indica a origem de alguém ou algo. Exemplos: brasileiro, pernambucano, francês e japonês.",
   },
@@ -398,7 +403,7 @@ const baseConhecimento = [
     assunto: "derivacaoSufixal",
     palavras: ["derivacao sufixal", "sufixacao"],
     resposta:
-      "Derivação sufixal forma palavras pelo acréscimo de um sufixo. Exemplo: feliz origina felicidade com o sufixo -dade.",
+      "Derivação sufixal forma palavras pelo acréscimo de um sufixo. Exemplo: feliz origina felicidade com o sufixo -idade.",
   },
   {
     assunto: "derivacaoPrefixalSufixal",
@@ -461,7 +466,7 @@ const baseConhecimento = [
       "Sigla é formada pelas letras iniciais de uma expressão. Exemplos: ONU (Organização das Nações Unidas) e CPF (Cadastro de Pessoas Físicas).",
   },
 
-  // 76–100: OUTROS PROCESSOS E MORFOLOGIA
+  // 76–101: OUTROS PROCESSOS E MORFOLOGIA
 
   {
     assunto: "acronimo",
@@ -477,7 +482,7 @@ const baseConhecimento = [
   },
   {
     assunto: "neologismo",
-    palavras: ["neologismo", "neologismos"],
+    palavras: ["neologismo", "neologismos", "palavra nova"],
     resposta:
       "Neologismo é a criação de uma palavra ou de um novo significado para uma palavra existente. Pode surgir de novas tecnologias, costumes e transformações sociais.",
   },
@@ -622,7 +627,7 @@ const baseConhecimento = [
 ];
 
 const baseConhecimentoParte2 = [
-  // 101–145: ANÁLISE SINTÁTICA
+  // 102–144: ANÁLISE SINTÁTICA
 
   {
     assunto: "sujeito",
@@ -689,12 +694,6 @@ const baseConhecimentoParte2 = [
     palavras: ["predicado verbo nominal", "predicado verbo-nominal"],
     resposta:
       "O predicado verbo-nominal apresenta dois núcleos: um verbo significativo e um predicativo. Exemplo: 'Os alunos chegaram cansados'.",
-  },
-  {
-    assunto: "verbo de ligacao",
-    palavras: ["verbo de ligacao", "verbos de ligacao"],
-    resposta:
-      "O verbo de ligação conecta o sujeito a uma característica ou estado. Exemplos: ser, estar, parecer, permanecer e ficar.",
   },
   {
     assunto: "predicativo do sujeito",
@@ -889,7 +888,7 @@ const baseConhecimentoParte2 = [
       "Os termos acessórios acrescentam informações à oração. São eles: adjunto adnominal, adjunto adverbial e aposto. O vocativo é um termo independente.",
   },
 
-  // 146–175: ORAÇÕES COORDENADAS E SUBORDINADAS
+  // 145–174: ORAÇÕES COORDENADAS E SUBORDINADAS
 
   {
     assunto: "oracao coordenada",
@@ -1111,7 +1110,7 @@ const baseConhecimentoParte2 = [
       "A oração reduzida não apresenta conjunção ou pronome relativo introdutório e possui verbo em uma forma nominal: infinitivo, gerúndio ou particípio. Exemplo: 'Ao chegar, avise'.",
   },
 
-  // 176–200: SEMÂNTICA E SIGNIFICAÇÃO
+  // 175–198: SEMÂNTICA E SIGNIFICAÇÃO
 
   {
     assunto: "semantica",
@@ -1199,7 +1198,7 @@ const baseConhecimentoParte2 = [
     assunto: "campo semantico",
     palavras: ["campo semantico", "campos semanticos"],
     resposta:
-      "Campo semântico é o conjunto de palavras relacionadas a uma mesma área de significado. Exemplo: escola, professor, aluno, prova e caderno.",
+      "Campo semântico é o conjunto de sentidos que uma palavra pode assumir conforme o contexto. Exemplo: 'partir' pode significar quebrar, dividir ou ir embora.",
   },
   {
     assunto: "campo lexical",
@@ -1261,16 +1260,10 @@ const baseConhecimentoParte2 = [
     resposta:
       "Paradoxo é uma ideia aparentemente contraditória que pode apresentar um sentido profundo. Exemplo: 'Estou cego de tanto ver'.",
   },
-  {
-    assunto: "neologismo",
-    palavras: ["neologismo", "palavra nova"],
-    resposta:
-      "Neologismo é a criação ou incorporação de uma palavra ou expressão nova na língua. Exemplo: palavras criadas para nomear novas tecnologias e comportamentos.",
-  },
 ];
 
 const baseConhecimentoParte3 = [
-  // 201–220: FIGURAS DE LINGUAGEM
+  // 199–217: FIGURAS DE LINGUAGEM
 
   {
     assunto: "figuras de linguagem",
@@ -1289,12 +1282,6 @@ const baseConhecimentoParte3 = [
     palavras: ["personificacao", "prosopopeia"],
     resposta:
       "Personificação atribui características ou ações humanas a animais, objetos ou elementos da natureza. Exemplo: 'O vento sussurrava'.",
-  },
-  {
-    assunto: "onomatopeia",
-    palavras: ["onomatopeia"],
-    resposta:
-      "Onomatopeia é a representação de sons por meio de palavras. Exemplos: 'tic-tac', 'miau', 'boom' e 'toc-toc'.",
   },
   {
     assunto: "aliteracao",
@@ -1393,7 +1380,7 @@ const baseConhecimentoParte3 = [
       "Figuras de construção alteram a estrutura habitual da frase para criar expressividade. Exemplos: elipse, zeugma, hipérbato e anacoluto.",
   },
 
-  // 221–235: ORTOGRAFIA E ACENTUAÇÃO
+  // 218–232: ORTOGRAFIA E ACENTUAÇÃO
 
   {
     assunto: "ortografia",
@@ -1469,12 +1456,14 @@ const baseConhecimentoParte3 = [
   },
   {
     assunto: "uso do por quê",
+    palavrasComAcento: ["uso do por quê", "por quê"],
     palavras: ["uso do por que acentuado", "por que no final da frase"],
     resposta:
       "Por quê, separado e com acento, é usado quando aparece no final de uma pergunta ou antes de uma pausa. Exemplo: 'Você saiu por quê?'.",
   },
   {
     assunto: "uso do porquê",
+    palavrasComAcento: ["uso do porquê", "porquê"],
     palavras: ["uso do porque substantivo", "porquê junto com acento"],
     resposta:
       "Porquê, junto e com acento, é um substantivo e significa motivo ou razão. Exemplo: 'Não entendi o porquê da discussão'.",
@@ -1486,7 +1475,7 @@ const baseConhecimentoParte3 = [
       "Mal é geralmente o contrário de bem. Mau é o contrário de bom. Exemplos: 'Ele passou mal' e 'Ele é um mau aluno'.",
   },
 
-  // 236–245: PONTUAÇÃO
+  // 233–242: PONTUAÇÃO
 
   {
     assunto: "ponto final",
@@ -1549,7 +1538,7 @@ const baseConhecimentoParte3 = [
       "O vocativo deve ser separado por vírgula. Exemplos: 'Maria, venha aqui!' e 'Venha aqui, Maria!'.",
   },
 
-  // 246–260: CONCORDÂNCIA, REGÊNCIA E CRASE
+  // 243–257: CONCORDÂNCIA, REGÊNCIA E CRASE
 
   {
     assunto: "concordancia com sujeito composto",
@@ -1567,7 +1556,7 @@ const baseConhecimentoParte3 = [
     assunto: "concordancia com porcentagem",
     palavras: ["concordancia com porcentagem"],
     resposta:
-      "A concordância com porcentagens depende da construção. Exemplo: '30% dos alunos faltaram'. Quando a porcentagem não vem acompanhada de especificação, pode ocorrer concordância no singular.",
+      "A concordância com porcentagens depende da construção. Exemplo: '30% dos alunos faltaram'. Quando não há especificação, o verbo concorda com o número: '1% faltou' e '30% faltaram'.",
   },
   {
     assunto: "concordancia com expressao de quantidade",
@@ -1642,7 +1631,7 @@ const baseConhecimentoParte3 = [
       "Em geral, não se usa crase antes de pronomes pessoais, de tratamento e indefinidos. Existem casos específicos, como 'à senhora' e 'àquela'.",
   },
 
-  // 261–275: GÊNEROS E TIPOS TEXTUAIS
+  // 258–272: GÊNEROS E TIPOS TEXTUAIS
 
   {
     assunto: "genero textual",
@@ -1738,7 +1727,7 @@ const baseConhecimentoParte3 = [
       "A carta aberta é um gênero textual destinado ao público, utilizado para apresentar reivindicações, críticas, opiniões ou manifestações sobre um tema.",
   },
 
-  // 276–290: INTERPRETAÇÃO E PRODUÇÃO TEXTUAL
+  // 273–287: INTERPRETAÇÃO E PRODUÇÃO TEXTUAL
 
   {
     assunto: "interpretacao de texto",
@@ -1831,7 +1820,7 @@ const baseConhecimentoParte3 = [
       "Repertório sociocultural é o conhecimento utilizado para enriquecer a argumentação. Pode incluir referências históricas, culturais, científicas, filosóficas e literárias.",
   },
 
-  // 291–300: LITERATURA BRASILEIRA E PORTUGUESA
+  // 288–297: LITERATURA BRASILEIRA E PORTUGUESA
 
   {
     assunto: "literatura",
@@ -1873,7 +1862,7 @@ const baseConhecimentoParte3 = [
     assunto: "naturalismo",
     palavras: ["naturalismo"],
     resposta:
-      "O Naturalismo apresenta influência científica e destaca a influência do ambiente, da hereditariedade e das condições sociais sobre o comportamento humano. Aluísio Azevedo é um autor importante.",
+      "O Naturalismo tem forte base científica e destaca a influência do ambiente, da hereditariedade e das condições sociais sobre o comportamento humano. Aluísio Azevedo é um autor importante.",
   },
   {
     assunto: "parnasianismo",
@@ -1901,36 +1890,63 @@ const baseConhecimentoCompleta = [
   ...baseConhecimentoParte3,
 ];
 
-function normalizarTexto(texto) {
-  return texto
+// Minúsculas, sem pontuação e com espaços padronizados (mantém os acentos)
+function limparTexto(texto) {
+  return String(texto ?? "")
+    .normalize("NFC")
     .toLowerCase()
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .replace(/[^\w\s]/g, " ")
-    .replace(/\s+/g, " ")
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
     .trim();
 }
 
-function identificarAssunto(mensagem) {
-  const texto = normalizarTexto(mensagem);
+function normalizarTexto(texto) {
+  return limparTexto(texto).normalize("NFD").replace(/[̀-ͯ]/g, "");
+}
 
-  const conteudosOrdenados = [...baseConhecimentoCompleta].sort((a, b) => {
-    const maiorA = Math.max(...a.palavras.map((p) => p.length));
-    const maiorB = Math.max(...b.palavras.map((p) => p.length));
-    return maiorB - maiorA;
-  });
+// Procura o termo como palavra inteira (aceitando plural simples),
+// para que "conto" não seja encontrado dentro de "encontro"
+function contemTermo(texto, termo) {
+  const padrao = termo
+    .split(" ")
+    .map((p) => {
+      if (p.endsWith("cao")) return `${p.slice(0, -2)}(?:ao|oes)`;
+      return p.length > 2 ? `${p}(?:s|es)?` : p;
+    })
+    .join(" ");
 
-  for (const conteudo of conteudosOrdenados) {
-    for (const palavra of conteudo.palavras) {
-      const palavraNormalizada = normalizarTexto(palavra);
+  return new RegExp(`(?:^| )${padrao}(?= |$)`).test(texto);
+}
 
-      if (texto.includes(palavraNormalizada)) {
-        return conteudo;
+// Retorna o conteúdo cujo termo encontrado é o mais longo (mais específico)
+function buscarMelhorTermo(texto, campo, preparar) {
+  let melhor = null;
+  let maiorTamanho = 0;
+
+  for (const conteudo of baseConhecimentoCompleta) {
+    for (const palavra of conteudo[campo] ?? []) {
+      const termo = preparar(palavra);
+
+      if (termo.length > maiorTamanho && contemTermo(texto, termo)) {
+        melhor = conteudo;
+        maiorTamanho = termo.length;
       }
     }
   }
 
-  return null;
+  return melhor;
+}
+
+function identificarAssunto(mensagem) {
+  // 1º: termos em que o acento muda o assunto (por quê / porquê)
+  // 2º: busca geral, ignorando acentos
+  return (
+    buscarMelhorTermo(
+      limparTexto(mensagem),
+      "palavrasComAcento",
+      limparTexto,
+    ) ??
+    buscarMelhorTermo(normalizarTexto(mensagem), "palavras", normalizarTexto)
+  );
 }
 
 function buscarResposta(mensagem) {
@@ -1941,4 +1957,13 @@ function buscarResposta(mensagem) {
   }
 
   return "Ainda não encontrei esse assunto na minha base de conhecimento. Tente perguntar sobre gramática, análise sintática, ortografia, interpretação de texto ou literatura!";
+}
+
+// Permite importar no Node.js sem causar erro no navegador
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = {
+    baseConhecimentoCompleta,
+    identificarAssunto,
+    buscarResposta,
+  };
 }
