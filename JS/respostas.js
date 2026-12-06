@@ -1444,13 +1444,13 @@ const baseConhecimentoParte3 = [
   },
   {
     assunto: "uso do por que",
-    palavras: ["uso do por que", "por que separado"],
+    palavras: ["uso do por que", "por que separado", "por que"],
     resposta:
       "Por que, separado e sem acento, é usado principalmente em perguntas diretas ou indiretas. Exemplo: 'Por que você faltou?'. Também pode significar 'pelo qual'.",
   },
   {
     assunto: "uso do porque",
-    palavras: ["uso do porque", "porque junto"],
+    palavras: ["uso do porque", "porque junto", "porque"],
     resposta:
       "Porque, junto e sem acento, é usado principalmente em respostas e explicações. Exemplo: 'Não fui porque estava doente'.",
   },
