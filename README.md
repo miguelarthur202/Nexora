@@ -2,14 +2,20 @@
 
 # 🚀 Nexora
 
-**Chatbot educacional para o aprendizado de Língua Portuguesa no ensino médio**
+### Chatbot educacional para o aprendizado de Língua Portuguesa
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.8-7952B3?style=flat&logo=bootstrap&logoColor=white)
-![Status](https://img.shields.io/badge/status-projeto%20acad%C3%AAmico-blue?style=flat)
-![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-green?style=flat)
+Tire dúvidas de gramática, ortografia, literatura e interpretação de texto com respostas rápidas, direto no navegador.
+
+<br>
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.8-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-2ea44f?style=flat-square)
+![Status](https://img.shields.io/badge/status-projeto%20acad%C3%AAmico-1f6feb?style=flat-square)
+![Respostas](https://img.shields.io/badge/respostas-297-orange?style=flat-square)
 
 </div>
 
@@ -17,40 +23,49 @@
 
 ## 📑 Sumário
 
-- [Sobre o projeto](#-sobre-o-projeto)
-- [Demonstração](#-demonstração)
-- [Funcionalidades](#️-funcionalidades)
-- [Assuntos disponíveis](#-assuntos-disponíveis)
-- [Tecnologias](#-tecnologias)
-- [Como executar](#️-como-executar)
-- [Como o chatbot funciona](#-como-o-chatbot-funciona)
-- [Como adicionar um novo assunto](#-como-adicionar-um-novo-assunto)
-- [Estrutura do projeto](#️-estrutura-do-projeto)
-- [Limitações conhecidas](#️-limitações-conhecidas)
-- [Equipe](#-equipe)
-- [Licença](#-licença)
+- [📖 Sobre o projeto](#-sobre-o-projeto)
+- [🎬 Demonstração](#-demonstração)
+- [✨ Funcionalidades](#-funcionalidades)
+- [📚 Assuntos disponíveis](#-assuntos-disponíveis)
+- [💻 Tecnologias](#-tecnologias)
+- [▶️ Como executar](#️-como-executar)
+- [🧠 Como o chatbot funciona](#-como-o-chatbot-funciona)
+- [➕ Como adicionar um novo assunto](#-como-adicionar-um-novo-assunto)
+- [🏗️ Estrutura do projeto](#️-estrutura-do-projeto)
+- [⚠️ Limitações conhecidas](#️-limitações-conhecidas)
+- [👨‍💻 Equipe](#-equipe)
+- [📄 Licença](#-licença)
 
 ---
 
 ## 📖 Sobre o projeto
 
-O **Nexora** é um chatbot educacional que ajuda estudantes do ensino médio a revisar conteúdos e esclarecer dúvidas de Língua Portuguesa. O estudante digita uma pergunta e recebe uma resposta programada, de forma simples, rápida e acessível.
+O **Nexora** ajuda estudantes do ensino médio a revisar conteúdos e esclarecer dúvidas de Língua Portuguesa. O estudante digita uma pergunta e recebe uma resposta programada, de forma simples, rápida e acessível.
 
-| | |
-|---|---|
-| **Objetivo** | Facilitar o acesso a conteúdos de Língua Portuguesa e incentivar o estudo autônomo. |
-| **Público-alvo** | Estudantes do ensino médio que querem revisar conteúdos e aprimorar seus conhecimentos. |
-| **Natureza** | Projeto acadêmico, desenvolvido para fins educacionais. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎯 Objetivo</h4>
+      Facilitar o acesso a conteúdos de Língua Portuguesa e incentivar o estudo autônomo.
+    </td>
+    <td width="50%" valign="top">
+      <h4>👥 Público-alvo</h4>
+      Estudantes do ensino médio que querem revisar conteúdos e aprimorar seus conhecimentos.
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 🎬 Demonstração
 
 <!-- Adicione aqui um print ou GIF da interface, por exemplo:
-![Demonstração do Nexora](docs/demo.gif)
+<p align="center">
+  <img src="docs/demo.gif" alt="Demonstração do Nexora" width="700">
+</p>
 -->
 
-**Exemplos de perguntas:**
+**Experimente perguntar:**
 
 ```text
 O que é substantivo?
@@ -62,30 +77,44 @@ O que é romantismo?
 
 ---
 
-## ⚙️ Funcionalidades
+## ✨ Funcionalidades
 
-| Funcionalidade | Descrição |
-|---|---|
-| **Perguntas e respostas** | O usuário envia perguntas e recebe respostas do chatbot. |
-| **Identificação de assuntos** | Reconhece palavras-chave na pergunta, ignorando maiúsculas, pontuação e acentos. |
-| **Base de conhecimento** | 297 respostas programadas sobre diferentes conteúdos de Língua Portuguesa. |
-| **Histórico de conversas** | Registra perguntas e respostas anteriores. Ao clicar em um item, a conversa rola até a pergunta e a destaca. |
-| **Limpar histórico** | Apaga todas as conversas salvas, com confirmação. |
-| **Armazenamento local** | Usa o `LocalStorage` para manter o histórico no navegador (até 100 conversas). |
-| **Interface responsiva** | Adapta-se a diferentes tamanhos de tela. |
+- 💬 **Perguntas e respostas:** envie perguntas e receba respostas de uma base com 297 respostas programadas sobre Língua Portuguesa.
+- 🔎 **Busca por palavras-chave:** reconhece o assunto da pergunta, ignorando maiúsculas, pontuação e acentos.
+- 🕘 **Histórico de conversas:** guarda até 100 conversas no navegador (`LocalStorage`). Ao clicar em um item, a conversa rola até a pergunta e a destaca. Um botão apaga tudo, com confirmação.
+- 📱 **Interface responsiva:** adapta-se a diferentes tamanhos de tela.
 
 ---
 
 ## 📚 Assuntos disponíveis
 
+<table>
+  <tr>
+    <td valign="top">
+
+**📝 Gramática**
 - Classes gramaticais, formação das palavras e morfologia
 - Análise sintática e orações coordenadas e subordinadas
-- Semântica e figuras de linguagem
-- Ortografia, acentuação e pontuação
 - Concordância, regência e crase
+
+    </td>
+    <td valign="top">
+
+**✍️ Língua e escrita**
+- Ortografia, acentuação e pontuação
+- Semântica e figuras de linguagem
 - Gêneros e tipos textuais
+
+    </td>
+    <td valign="top">
+
+**📖 Texto e literatura**
 - Interpretação e produção textual
 - Literatura brasileira e portuguesa (movimentos literários)
+
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -98,6 +127,7 @@ O que é romantismo?
 | **JavaScript (Vanilla)** | Lógica e funcionamento do chatbot |
 | **Bootstrap 5.3.8** | Componentes de interface e responsividade |
 
+> [!NOTE]
 > O projeto usa JavaScript puro, sem frameworks como React, Vue ou Angular.
 
 ---
@@ -114,20 +144,31 @@ git clone https://github.com/miguelarthur202/Nexora.git
 cd Nexora
 ```
 
-Em seguida, abra o arquivo `index.html` no navegador (ou use a extensão *Live Server* no Visual Studio Code), digite uma pergunta e clique em **Enviar** ou pressione **Enter**.
+Depois, abra o arquivo `index.html` no navegador (ou use a extensão *Live Server* no Visual Studio Code), digite uma pergunta e clique em **Enviar** ou pressione **Enter**.
 
 ---
 
 ## 🧠 Como o chatbot funciona
 
-1. O usuário digita uma pergunta no campo de mensagens.
-2. O JavaScript valida o texto digitado.
-3. A busca procura palavras-chave na pergunta, aceitando apenas **palavras inteiras** (por exemplo, "conto" não é encontrado dentro de "encontro") e **plurais simples**.
-4. Se mais de um termo for encontrado, vale o **mais específico**, ou seja, o mais longo.
-5. A resposta correspondente é exibida na conversa.
-6. A pergunta e a resposta são salvas no histórico.
+```mermaid
+flowchart LR
+    A[Usuário digita<br>a pergunta] --> B[Validação<br>do texto]
+    B --> C[Busca por<br>palavras-chave]
+    C --> D{Assunto<br>encontrado?}
+    D -- Sim --> E[Exibe a<br>resposta]
+    D -- Não --> F[Avisa e sugere<br>temas]
+    E --> G[Salva no<br>histórico]
+    F --> G
+```
 
-> **Atenção aos acentos:** a busca ignora acentos na maioria dos casos, mas respeita os de "por quê" e "porquê", que têm significados diferentes.
+**Regras da busca:**
+
+- Aceita apenas **palavras inteiras**. Por exemplo, "conto" não é encontrado dentro de "encontro".
+- Aceita **plurais simples**.
+- Se mais de um termo for encontrado, vale o **mais específico**, ou seja, o mais longo.
+
+> [!IMPORTANT]
+> A busca ignora acentos na maioria dos casos, mas respeita os de "por quê" e "porquê", que têm significados diferentes.
 
 Se nenhum assunto for encontrado, o chatbot avisa e sugere temas como gramática, análise sintática, ortografia, interpretação de texto e literatura.
 
@@ -146,11 +187,11 @@ Cada assunto é um objeto na lista de `JS/respostas.js`:
 },
 ```
 
-**Regras:**
+> [!TIP]
+> Escreva os termos em **minúsculas e sem acento**. A exceção é o campo opcional `palavrasComAcento`, usado quando o acento muda o sentido.
 
-- Escreva os termos em **minúsculas e sem acento**. A exceção é o campo opcional `palavrasComAcento`, usado quando o acento muda o sentido.
-- O `assunto` **não pode se repetir**.
-- Um mesmo termo **não deve aparecer** em assuntos diferentes.
+> [!WARNING]
+> O `assunto` **não pode se repetir**, e um mesmo termo **não deve aparecer** em assuntos diferentes.
 
 ---
 
@@ -164,6 +205,7 @@ Nexora/
 │   ├── respostas.js     # Base de conhecimento e busca por assunto
 │   └── script.js        # Lógica do chatbot, mensagens e histórico
 ├── index.html           # Estrutura principal da aplicação
+├── LICENSE              # Licença MIT
 └── README.md            # Documentação do projeto
 ```
 
@@ -171,7 +213,7 @@ Nexora/
 
 ## ⚠️ Limitações conhecidas
 
-- O chatbot responde apenas aos assuntos presentes na base de conhecimento. Perguntas fora dela recebem uma mensagem padrão com sugestões de temas.
+- O chatbot responde apenas aos assuntos da base de conhecimento. Perguntas fora dela recebem uma mensagem padrão com sugestões de temas.
 - O histórico fica salvo no navegador (`LocalStorage`) e não é compartilhado entre dispositivos.
 - É preciso estar online para carregar o Bootstrap e as fontes do Google.
 
@@ -179,14 +221,36 @@ Nexora/
 
 ## 👨‍💻 Equipe
 
-O Nexora foi desenvolvido por uma equipe de quatro integrantes:
+O Nexora foi desenvolvido por uma equipe de quatro integrantes.
 
-| Integrante | GitHub |
-|---|---|
-| miguelarthur202 | [@miguelarthur202](https://github.com/miguelarthur202) |
-| miguelitopereiraa-dev | [@miguelitopereiraa-dev](https://github.com/miguelitopereiraa-dev) |
-| Guilherme Cauã | [@gui-cauadev](https://github.com/gui-cauadev) |
-| rayannemelo222 | [@rayannemelo222](https://github.com/rayannemelo222) |
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://github.com/miguelarthur202">
+        <img src="https://github.com/miguelarthur202.png" width="90" alt="Miguel Arthur"><br>
+        <b>Miguel Arthur</b>
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/miguelitopereiraa-dev">
+        <img src="https://github.com/miguelitopereiraa-dev.png" width="90" alt="Miguel Pereira"><br>
+        <b>Miguel Pereira</b>
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/rayannemelo222">
+        <img src="https://github.com/rayannemelo222.png" width="90" alt="Rayanne Melo"><br>
+        <b>Rayanne Melo</b>
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/gui-cauadev">
+        <img src="https://github.com/gui-cauadev.png" width="90" alt="Guilherme Cauã"><br>
+        <b>Guilherme Cauã</b>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
