@@ -128,7 +128,12 @@ O framework disponibiliza componentes e classes que facilitam a organização do
 
 ## 👨‍💻 Equipe de desenvolvimento
 
-O Nexora foi desenvolvido por uma equipe de quatro integrantes, com responsabilidades divididas entre as etapas de desenvolvimento e integração do projeto.
+O Nexora foi desenvolvido por uma equipe de quatro integrantes:
+
+- [miguelarthur202](https://github.com/miguelarthur202)
+- [miguelitopereiraa-dev](https://github.com/miguelitopereiraa-dev)
+- [Guilherme Cauã](https://github.com/gui-cauadev)
+- [rayannemelo222](https://github.com/rayannemelo222)
 
 ## 📌 Status do projeto
 
