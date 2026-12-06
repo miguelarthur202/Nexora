@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap");
+ @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap");
 
 :root {
   --nexora-roxo: #c85e43;
@@ -387,10 +387,9 @@ body {
 }
 
 #listaHistorico {
-  overflow: hidden;
   border: 1px solid var(--nexora-borda);
   border-radius: var(--nexora-radius);
-  background: rgba(255, 253, 248, 0.72);
+  background: var(--nexora-papel);
   box-shadow: 0 8px 24px rgba(50, 45, 37, 0.045);
   scrollbar-color: #c9c1b3 transparent;
   scrollbar-width: thin;
