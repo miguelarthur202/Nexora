@@ -17,11 +17,31 @@ Estudantes do ensino médio que desejam revisar conteúdos, esclarecer dúvidas 
 ## ⚙️ Funcionalidades
 
 - **Perguntas e respostas:** permite que o usuário envie perguntas e receba respostas do chatbot.
-- **Identificação de assuntos:** identifica palavras-chave para reconhecer o conteúdo solicitado.
-- **Base de conhecimento:** disponibiliza respostas programadas sobre diferentes conteúdos de Língua Portuguesa.
-- **Histórico de conversas:** registra as perguntas e respostas anteriores.
-- **Armazenamento local:** utiliza o LocalStorage para preservar o histórico de conversas no navegador.
-- **Interface responsiva:** permite adaptar a interface a diferentes tamanhos de tela.
+- **Identificação de assuntos:** identifica palavras-chave para reconhecer o conteúdo solicitado, ignorando maiúsculas, pontuação e acentos.
+- **Base de conhecimento:** disponibiliza 297 respostas programadas sobre diferentes conteúdos de Língua Portuguesa.
+- **Histórico de conversas:** registra as perguntas e respostas anteriores. Ao clicar em um item, a conversa rola até aquela pergunta e a destaca.
+- **Limpar histórico:** botão que apaga todas as conversas salvas, com confirmação.
+- **Armazenamento local:** utiliza o LocalStorage para preservar o histórico no navegador (até 100 conversas).
+- **Interface responsiva:** adapta a interface a diferentes tamanhos de tela.
+
+## 📚 Assuntos disponíveis
+
+- Classes gramaticais, formação das palavras e morfologia
+- Análise sintática e orações coordenadas e subordinadas
+- Semântica e figuras de linguagem
+- Ortografia, acentuação e pontuação
+- Concordância, regência e crase
+- Gêneros e tipos textuais
+- Interpretação e produção textual
+- Literatura brasileira e portuguesa (movimentos literários)
+
+**Exemplos de perguntas:**
+
+- `O que é substantivo?`
+- `Quando usar crase?`
+- `Qual a diferença entre por quê e porquê?`
+- `O que é uma oração subordinada?`
+- `O que é romantismo?`
 
 ## 💻 Tecnologias utilizadas
 
@@ -56,7 +76,7 @@ Nexora/
 - **index.html:** contém a estrutura principal da aplicação.
 - **CSS/style.css:** responsável pela estilização personalizada.
 - **JS/script.js:** contém a lógica principal do chatbot, envio de mensagens e gerenciamento do histórico.
-- **JS/respostas.js:** contém a base de conhecimento e as respostas programadas.
+- **JS/respostas.js:** contém a base de conhecimento, as respostas programadas e a busca por assunto.
 - **README.md:** apresenta as informações e a documentação do projeto.
 
 ## 🧠 Funcionamento do chatbot
@@ -64,11 +84,31 @@ Nexora/
 O funcionamento do Nexora acontece por meio de algumas etapas:
 
 1. O usuário digita uma pergunta no campo de mensagens.
-2. O JavaScript captura e trata o texto digitado.
-3. O sistema identifica palavras-chave relacionadas ao assunto.
-4. A base de conhecimento procura uma resposta correspondente.
-5. A resposta é apresentada na conversa.
+2. O JavaScript valida o texto digitado.
+3. A busca procura palavras-chave na pergunta, aceitando apenas palavras inteiras (por exemplo, "conto" não é encontrado dentro de "encontro") e plurais simples.
+4. Se mais de um termo for encontrado, vale o mais específico, ou seja, o mais longo.
+5. A resposta correspondente é apresentada na conversa.
 6. A pergunta e a resposta são armazenadas no histórico.
+
+**Atenção aos acentos:** a busca ignora acentos na maioria dos casos, mas respeita os de "por quê" e "porquê", que têm significados diferentes.
+
+Se nenhum assunto for encontrado, o chatbot avisa e sugere temas como gramática, análise sintática, ortografia, interpretação de texto e literatura.
+
+## ➕ Como adicionar um novo assunto
+
+Cada assunto é um objeto na lista de `JS/respostas.js`:
+
+```js
+{
+  assunto: "nome do assunto",
+  palavras: ["termo 1", "termo 2"],
+  resposta:
+    "Texto da resposta que o chatbot vai exibir.",
+},
+```
+
+- Escreva os termos em **minúsculas e sem acento** (exceto no campo opcional `palavrasComAcento`, usado quando o acento muda o sentido).
+- O `assunto` não pode se repetir, e um mesmo termo não deve aparecer em assuntos diferentes.
 
 ## 📱 Interface e responsividade
 
@@ -83,6 +123,8 @@ O framework disponibiliza componentes e classes que facilitam a organização do
 3. Abra o arquivo `index.html` no navegador.
 4. Digite uma pergunta no campo de mensagens.
 5. Clique em **Enviar** ou pressione Enter para receber uma resposta.
+
+> O Bootstrap e as fontes do Google são carregados pela internet, então é preciso estar conectado para ver o visual completo.
 
 ## 👨‍💻 Equipe de desenvolvimento
 
