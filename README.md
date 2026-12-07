@@ -87,31 +87,31 @@ O que é romantismo?
 ## 📚 Assuntos disponíveis
 
 <table>
-  <tr>
-    <td valign="top">
+<tr>
+<td valign="top">
 
 **📝 Gramática**<br>
 Classes gramaticais, formação das palavras e morfologia<br>
 Análise sintática e orações coordenadas e subordinadas<br>
-Concordância, regência e crase<br>
+Concordância, regência e crase
 
-    </td>
-    <td valign="top">
+</td>
+<td valign="top">
 
 **✍️ Língua e escrita**<br>
 Ortografia, acentuação e pontuação<br>
 Semântica e figuras de linguagem<br>
-Gêneros e tipos textuais<br>
+Gêneros e tipos textuais
 
-    </td>
-    <td valign="top">
+</td>
+<td valign="top">
 
 **📖 Texto e literatura**<br>
 Interpretação e produção textual<br>
-Literatura brasileira e portuguesa (movimentos literários)<br>
+Literatura brasileira e portuguesa (movimentos literários)
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 ---
