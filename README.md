@@ -13,8 +13,6 @@ Tire dúvidas de gramática, ortografia, literatura e interpretação de texto c
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.8-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-![Status](https://img.shields.io/badge/status-projeto%20acad%C3%AAmico-1f6feb?style=flat-square)
-
 </div>
 
 ---
@@ -76,7 +74,7 @@ O que é romantismo?
 
 ## ✨ Funcionalidades
 
-💬 **Perguntas e respostas:** envie perguntas e receba respostas programadas sobre Língua Portuguesa.
+💬 **Perguntas e respostas:** envie perguntas e receba respostas de uma base com 297 respostas programadas sobre Língua Portuguesa.
 
 🔎 **Busca por palavras-chave:** reconhece o assunto da pergunta, ignorando maiúsculas, pontuação e acentos.
 
@@ -92,33 +90,25 @@ O que é romantismo?
   <tr>
     <td valign="top">
 
-**📝 Gramática**
-
-Classes gramaticais, formação das palavras e morfologia
-
-Análise sintática e orações coordenadas e subordinadas
-
-Concordância, regência e crase
+**📝 Gramática**<br>
+Classes gramaticais, formação das palavras e morfologia<br>
+Análise sintática e orações coordenadas e subordinadas<br>
+Concordância, regência e crase<br>
 
     </td>
     <td valign="top">
 
-**✍️ Língua e escrita**
-
-Ortografia, acentuação e pontuação
-
-Semântica e figuras de linguagem
-
-Gêneros e tipos textuais
+**✍️ Língua e escrita**<br>
+Ortografia, acentuação e pontuação<br>
+Semântica e figuras de linguagem<br>
+Gêneros e tipos textuais<br>
 
     </td>
     <td valign="top">
 
-**📖 Texto e literatura**
-
-Interpretação e produção textual
-
-Literatura brasileira e portuguesa (movimentos literários)
+**📖 Texto e literatura**<br>
+Interpretação e produção textual<br>
+Literatura brasileira e portuguesa (movimentos literários)<br>
 
     </td>
   </tr>
