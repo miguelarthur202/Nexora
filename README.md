@@ -8,6 +8,7 @@ Tire dúvidas de gramática, ortografia, literatura e interpretação de texto c
 
 <br>
 
+<a href="https://miguelarthur202.github.io/Nexora/"><img src="https://img.shields.io/badge/🌐_Acessar_o_Nexora-online-2ea44f?style=for-the-badge" alt="Acessar o Nexora"></a>
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -59,6 +60,8 @@ O **Nexora** ajuda estudantes do ensino médio a revisar conteúdos e esclarecer
   <img src="docs/demo.gif" alt="Demonstração do Nexora" width="700">
 </p>
 -->
+
+🔗 **Acesse online:** [miguelarthur202.github.io/Nexora](https://miguelarthur202.github.io/Nexora/)
 
 **Experimente perguntar:**
 
@@ -131,6 +134,9 @@ Literatura brasileira e portuguesa (movimentos literários)
 ---
 
 ## ▶️ Como executar
+
+> [!TIP]
+> Não quer clonar o projeto? Use direto no navegador: https://miguelarthur202.github.io/Nexora/
 
 **Pré-requisitos:** um navegador atualizado e conexão com a internet (o Bootstrap e as fontes do Google são carregados por CDN).
 
